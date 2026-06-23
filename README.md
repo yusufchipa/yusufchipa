@@ -1,6 +1,6 @@
 ## 👾 About Me:
 Hi, I'm Yusuf Chipa — a Computer Science student with a passion for development<br>
-I'm a web developer and a beginner mobile app developer<br>
+I'm a web and mobile app developer with 3 years of experience!<br>
 I leverage AI tools for fast and efficient development, while having a solid grasp of core programming concepts<br>
 Always on the lookout for opportunities to learn more and grow professionally
 Currently learning video editing and motion graphics using Final Cut Pro and Adobe After <br>
